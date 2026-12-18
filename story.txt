@@ -1,0 +1,5 @@
+The sun is shining.
+Python is easy.
+This is a story.
+Hello everyone.
+Today is Monday.
